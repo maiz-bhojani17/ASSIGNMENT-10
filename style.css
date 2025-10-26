@@ -1,0 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=Satisfy&display=swap');
+
+body {
+  font-family: 'Satisfy', cursive;
+  background-color:rgb(219, 219, 249);
+}
+
+
+
+h1{
+    font-weight:bolder;
+    color: green;
+}
+
+h2{
+    font-weight: bolder;
+    color: red;
+}
+
+h3{
+    font-weight: bolder;
+    color: darkred;
+}
+
